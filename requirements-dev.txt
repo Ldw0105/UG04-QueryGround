@@ -1,0 +1,5 @@
+-r requirements.txt
+psutil
+scipy
+scikit-learn==1.6.1
+threadpoolctl

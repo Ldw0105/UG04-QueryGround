@@ -1,0 +1,22 @@
+{
+  "variant": "s0",
+  "storage": "FP16 byte planes, round-to-nearest-even by 2 bits in large tensors",
+  "query_count": 452,
+  "min_reference_cosine": 0.9996835589408875,
+  "weights_bytes": 22807338,
+  "upstream": {
+    "mobileclip2_s0.pt": {
+      "upstream": "https://huggingface.co/apple/MobileCLIP2-S0",
+      "url": "https://modelscope.cn/api/v1/models/apple/MobileCLIP2-S0/repo?Revision=2df657db2818e3698f6eb9a02150b7e0ee59f7a0&FilePath=mobileclip2_s0.pt",
+      "bytes": 299864852,
+      "sha256": "bc3bc861baa680df2f9e3dc1aa0acbe5a21af21032df385026dda70c33505aa6"
+    },
+    "LICENSE": {
+      "upstream": "https://huggingface.co/apple/MobileCLIP2-S0",
+      "url": "https://modelscope.cn/api/v1/models/apple/MobileCLIP2-S0/repo?Revision=11741f5e3b25910be74d8be4795a972e8096cbd3&FilePath=LICENSE",
+      "bytes": 5816,
+      "sha256": "30c59d255d2b4075ba11b81ce5aa0109c28d28138d66d52f7f5d8cbba814df8b"
+    }
+  },
+  "low_mantissa_bits_rounded_in_large_arrays": 2
+}

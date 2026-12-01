@@ -1,0 +1,1 @@
+{"id": "chair-example", "image": "chair.jpg", "instruction": "检查画面中有没有一把椅子。", "candidate_skills": ["search_target", "approach_target", "observe_target", "inspect_status", "read_text", "record_evidence"], "task_state": {"context": "已到指定作业点。"}}

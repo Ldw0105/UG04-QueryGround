@@ -1,0 +1,20 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.txt text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+*.cu text eol=lf
+*.ptx text eol=lf
+*.ts binary
+*.pt binary
+*.npz binary
+*.so binary
+*.cubin binary
+*.jpg binary
+weights/** -text -whitespace
+runtime/** -whitespace

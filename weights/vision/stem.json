@@ -1,0 +1,22 @@
+{
+  "in_channels": 3,
+  "out_channels": 64,
+  "kernel_size": [
+    3,
+    3
+  ],
+  "stride": [
+    2,
+    2
+  ],
+  "padding": [
+    1,
+    1
+  ],
+  "dilation": [
+    1,
+    1
+  ],
+  "groups": 1,
+  "activation": "GELU"
+}
