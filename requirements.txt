@@ -1,3 +1,7 @@
-torch>=2.1
-numpy
-Pillow>=9.1
+# Uses packages pre-installed in the workshop offline GPU container (no internet installation required)
+torch>=2.1.0
+transformers>=4.57.0
+accelerate>=0.30.0
+safetensors>=0.4.0
+Pillow>=10.0.0
+numpy>=1.24.0

@@ -7,3 +7,9 @@ Thumbs.db
 /data/
 /outputs/
 /dist/
+/models_4b_raw/
+models/model.safetensors
+models/tokenizer.json
+models/vocab.json
+models/merges.txt
+*.zip

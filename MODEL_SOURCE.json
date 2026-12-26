@@ -1,0 +1,9 @@
+{
+  "base_model": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct",
+  "checkpoint": "https://huggingface.co/unsloth/Qwen3-VL-4B-Instruct-unsloth-bnb-4bit",
+  "mirror": "https://modelscope.cn/models/unsloth/Qwen3-VL-4B-Instruct-unsloth-bnb-4bit",
+  "model_safetensors_sha256": "f4b50219214daf4769bb2a84abcc87c0f4713ba3161a8c9f9c19aea91ca412fc",
+  "model_safetensors_bytes": 2360918704,
+  "license": "Apache-2.0",
+  "derived_quantization": "Pure-PyTorch 100% Full 4-bit Symmetric 15-Level LUT (K=7, group=64, FP16 scales, 2 weights/byte, zero external quantization libs); DEFLATE-friendly ~1.87 GiB upload package; auto-dequantizes to native BF16 on RTX A6000"
+}
